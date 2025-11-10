@@ -1,0 +1,9 @@
+{
+  "real_images": [],
+  "ai_images": [],
+  "total_samples": 0,
+  "class_distribution": {
+    "real": 0,
+    "ai": 0
+  }
+}
